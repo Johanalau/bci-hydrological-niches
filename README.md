@@ -99,7 +99,7 @@ install.packages("terra")
 1. Clone the repository and move into it.
 
    ```
-   git clone https://github.com/<user>/bci-hydrological-niches.git
+   git clone https://github.com/<Johanalau>/bci-hydrological-niches.git
    cd bci-hydrological-niches
    ```
 
