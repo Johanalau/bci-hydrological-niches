@@ -11,7 +11,7 @@ scenarios.
 ## Purpose of this repository
 
 The repository holds the spatial data preparation and the habitat-change
-mapping for that thesis — the two scripted steps of the workflow.
+mapping for that thesis - the two scripted steps of the workflow.
 
 **`01_build_rasters.R`** builds the predictor layers. Elevation points and
 late dry-season soil water potential (SWP) values come as XYZ tables in the
@@ -50,7 +50,7 @@ soil water potential surface from the study by Kupers et al.
 
 **Use of AI.** I used Anthropic's Claude when preparing this repository. The
 scripts are the ones I wrote during the thesis; Claude helped me tidy them for
-publication — moving hard-coded paths into variables at the top, fixing a
+publication - moving hard-coded paths into variables at the top, fixing a
 variable-name error in the raster script and a plotting order bug that dropped
 the species title, and translating my Spanish comments into English. A Python
 script that regenerated some thesis figures was written with Claude and is
