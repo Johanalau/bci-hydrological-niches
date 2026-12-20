@@ -137,7 +137,7 @@ The files `habitat_change_summary.csv`, `Pouteria_reticulata_habitat_change.png`
 and `Quararibea_asterolepis_habitat_change.png` hold results from the thesis run: the summary table for all
 fifteen species and the figures for the two extremes of the community response.
 Under RCP 2.6, *Pouteria reticulata* gains 52.4% of the plot while *Quararibea
-asterolepis* loses 33.9% — from the same forced change in soil water.
+asterolepis* loses 33.9% - from the same forced change in soil water.
 
 ## Author
 
