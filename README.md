@@ -141,5 +141,5 @@ asterolepis* loses 33.9% — from the same forced change in soil water.
 
 ## Author
 
-Johana C. Lau Ortega — MSc Sustainable Land Management, Ghent University and
+Johana C. Lau Ortega - MSc Sustainable Land Management, Ghent University and
 Vrije Universiteit Brussel.
